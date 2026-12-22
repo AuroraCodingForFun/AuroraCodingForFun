@@ -18,9 +18,6 @@ I'm studying at UNIVE Cà Foscari. I always had a passion for code and new techn
 😄 &nbsp;Pronouns: **She/her (Lei)**
 
 ### 🛠️ Tech Stack
-<picture>
-  <img src="/metrics.plugin.topics.icons.svg" alt="Topics">
-</picture>
 
 <p align="left">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
