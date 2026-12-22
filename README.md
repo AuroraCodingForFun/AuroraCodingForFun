@@ -41,6 +41,7 @@ I'm studying at UNIVE Cà Foscari. I always had a passion for code and new techn
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
 </p>
 
+
 ### 📊 GitHub Stats
 <p align="center">
   <img src="/github-metrics.svg" alt="Metrics" width="48%">
@@ -52,10 +53,13 @@ I'm studying at UNIVE Cà Foscari. I always had a passion for code and new techn
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=AuroraCodingForFun&layout=compact&theme=tokyonight&title_color=00ff2f&icon_color=00ff2f&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
-### 📈 Contribution Graph
+### 📌 Projects
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=AuroraCodingForFun&bg_color=00000000&color=00ff2f&line=00ff2f&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <a href="https://github.com/AuroraCodingForFun/AuroraCodingForFun"><img width="49%" src="https://github-readme-stats-five-sigma-99.vercel.app/api/pin/?username=AuroraCodingForFun&repo=AuroraCodingForFun&title_color=00ff2f&icon_color=00ff2f&text_color=c9d1d9&bg_color=35,0d1117,0d1117,0b2e16&hide_border=true&border_radius=16&description_lines_count=2" alt="AuroraCodingForFun: My GitHub profile" /></a>
+  <a href="https://github.com/AuroraCodingForFun/BlogSite"><img width="49%" src="https://github-readme-stats-five-sigma-99.vercel.app/api/pin/?username=AuroraCodingForFun&repo=BlogSite&title_color=00ff2f&icon_color=00ff2f&text_color=c9d1d9&bg_color=35,0d1117,0d1117,0b2e16&hide_border=true&border_radius=16&description_lines_count=2" alt="BlogSite: My own personal blog site, come and take a look" /></a>
+  <a href="https://github.com/AuroraCodingForFun/OOP-Exercises"><img width="49%" src="https://github-readme-stats-five-sigma-99.vercel.app/api/pin/?username=AuroraCodingForFun&repo=OOP-Exercises&title_color=00ff2f&icon_color=00ff2f&text_color=c9d1d9&bg_color=35,0d1117,0d1117,0b2e16&hide_border=true&border_radius=16&description_lines_count=2" alt="OOP-Exercises: Exercises to prepare myself for my OOP exam" /></a>
+  <a href="https://github.com/AuroraCodingForFun/SocialNetworkAnalysisProject"><img width="49%" src="https://github-readme-stats-five-sigma-99.vercel.app/api/pin/?username=AuroraCodingForFun&repo=SocialNetworkAnalysisProject&title_color=00ff2f&icon_color=00ff2f&text_color=c9d1d9&bg_color=35,0d1117,0d1117,0b2e16&hide_border=true&border_radius=16&description_lines_count=2" alt="SocialNetworkAnalysisProject: Social Network Analysis exam about co-occurrence of tropes in Horror fiction" /></a>
 </p>
 
 ### 💭 Dev Quote
